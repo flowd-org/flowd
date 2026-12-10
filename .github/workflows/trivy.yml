@@ -29,6 +29,6 @@ jobs:
           output: trivy-results.sarif
 
       - name: Upload Trivy scan results to GitHub Security tab
-        uses: github/codeql-action/upload-sarif@19b3a84f58f551a99396341585444cb37be03324
+        uses: github/codeql-action/upload-sarif@85fbd84f16fa50e45d9220231f4d97196476e3bf
         with:
           sarif_file: trivy-results.sarif
